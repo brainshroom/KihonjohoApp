@@ -1,0 +1,109 @@
+body {
+    font-family: 'Noto Sans JP', 'Segoe UI', 'Meiryo', sans-serif;
+    background: linear-gradient(135deg, #f7f7fa 0%, #e0e7ff 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+header {
+    background: linear-gradient(90deg, #7f53ac 0%, #657ced 100%);
+    color: #fff;
+    padding: 2rem 1rem 1rem 1rem;
+    text-align: center;
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+    box-shadow: 0 4px 16px rgba(127, 83, 172, 0.08);
+}
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 0.1em;
+    margin: 0 0 0.5em 0;
+    font-weight: 900;
+    text-shadow: 0 2px 8px #657ced44;
+}
+nav {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+}
+nav button {
+    padding: 0.7rem 1.7rem;
+    border: none;
+    border-radius: 2rem;
+    background: linear-gradient(90deg, #fff 60%, #e0e7ff 100%);
+    color: #7f53ac;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #7f53ac22;
+    transition: background 0.2s, color 0.2s, transform 0.1s;
+    outline: none;
+}
+nav button:hover, nav button:focus {
+    background: linear-gradient(90deg, #e0e7ff 0%, #fff 100%);
+    color: #657ced;
+    transform: translateY(-2px) scale(1.04);
+}
+#main-content {
+    max-width: 98vw;
+    width: 100%;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 24px rgba(127, 83, 172, 0.10);
+    padding: 2.2rem 1.2rem;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.question-block {
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(90deg, #e0e7ff 0%, #fff 100%);
+    border-radius: 1.2rem;
+    box-shadow: 0 2px 8px #657ced22;
+    padding: 1.5rem 1rem;
+    font-size: 1.1rem;
+}
+.choice-btn {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.8rem 1rem;
+    border: none;
+    border-radius: 1rem;
+    background: #f7f7fa;
+    color: #7f53ac;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+.choice-btn:hover, .choice-btn:focus {
+    background: #d1d5fa;
+    color: #fff;
+    transform: scale(1.03);
+}
+#feedback {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    #main-content {
+        padding: 1rem 0.2rem;
+        min-height: 200px;
+    }
+    .question-block {
+        padding: 1rem 0.3rem;
+        font-size: 1rem;
+    }
+    nav button {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+}
