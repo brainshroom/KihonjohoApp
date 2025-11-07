@@ -1,0 +1,36 @@
+[
+  {
+    "id": "r6",
+    "label": "R6",
+    "json": "data/r6/questions_r6.json"
+  },
+  {
+    "id": "r7",
+    "label": "R7",
+    "json": "data/r7/questions_r7.json"
+  },
+  {
+    "id": "2021nen6gatu",
+    "label": "2021年6月",
+    "json": "data/2021nen6gatu/questions_2021nen6gatu.json",
+    "fallbackJson": "data/kihonjo(ラファエル)/2021nen6gatu/questions_2021nen6gatu.json"
+  },
+  {
+    "id": "2021nen7gatu",
+    "label": "2021年7月",
+    "json": "data/2021nen7gatu/questions_2021nen7gatu.json",
+    "fallbackJson": "data/kihonjo(ラファエル)/2021nen7gatu/questions_2021nen7gatu.json"
+  },
+  {
+    "id": "2021nen12gatu",
+    "label": "2021年12月",
+    "json": "data/2021nen12gatu/questions_2021nen12gatu.json",
+    "fallbackJson": "data/kihonjo(ラファエル)/2021nen12gatu/questions_2021nen12gatu.json"
+  }
+  ,
+  {
+    "id": "2022january",
+    "label": "2022年1月",
+    "json": "data/2022january/questions_2022january.json"
+  }
+]
